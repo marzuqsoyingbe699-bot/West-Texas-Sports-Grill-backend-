@@ -43,7 +43,7 @@ A full-featured restaurant website with menu ordering, admin dashboard, reservat
 1. **Clone the repository:**
 ```bash
 git clone https://github.com/YOUR-USERNAME/West-Texas-Sports-Grill-backend.git
-cd west-texas-sports-grill
+cd west-texas-sports-grill-backend
 
 2.**Install dependencies:**
 npm install
