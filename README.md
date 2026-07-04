@@ -45,14 +45,4 @@ A full-featured restaurant website with menu ordering, admin dashboard, reservat
 git clone https://github.com/YOUR-USERNAME/West-Texas-Sports-Grill-backend.git
 cd west-texas-sports-grill-backend
 
-2.**Install dependencies:**
-npm install
-# PowerShell
-$env:SMTP_USER = "your-email@gmail.com"
-$env:SMTP_PASS = "your-app-password"
-$env:SMTP_HOST = "smtp.gmail.com"
-$env:SMTP_PORT = "587"
 
-npm start
-
-http://localhost:3000
